@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+
+.container h1 {
+  font-size: 2.25rem;
+  margin-bottom: 1.5rem;
+  color: #38bdf8;
+  letter-spacing: 0.5px;
+}
+
+/* Search Bar */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+form input[type="search"] {
+  width: 100%;
+  max-width: 420px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background-color: #1e293b;
+  color: #f8fafc;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+form input[type="search"]:focus {
+  border-color: #38bdf8;
+}
+
+form button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+form button:hover {
+  background-color: #7dd3fc;
+}
+
+form button:active {
+  transform: scale(0.98);
+}
+
+/* Responsive Movie Grid */
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Individual Movie Card */
+.movie {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35);
+}
+
+.movie h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.35rem;
+  color: #f1f5f9;
+}
+
+.movie p {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-bottom: 0.75rem;
+}
+
+.movie img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  background-color: #0f172a;
+}
+
+/* Hide the <hr /> since cards are in a grid */
+.movie hr {
+  display: none;
+}
